@@ -6652,6 +6652,22 @@
       { id: 19, name: "Shivansh" },
       { id: 20, name: "Jerry" }
     ];
+    window.whograded = () => {
+      let graderId = window.kclass.ng.context._paging?._currentPage?.gradingStudyUnitInfo?.BeforeGraderID;
+      console.debug(`BeforeGraderID: ${graderId}`);
+      if (graderId) {
+        if (graderId.startsWith("A") || graderId == "DUMMY") {
+          return;
+        }
+        if (graderId.length > 10) {
+          let i4 = parseInt(graderId.substr(graderId.length - 2, 2));
+          let login = logins.find((l3) => l3.id == i4);
+          if (login) {
+            console.debug(login.name);
+          }
+        }
+      }
+    };
     return /* @__PURE__ */ u3("details", { class: "loginAssistantsList", open: !isMobile, children: [
       /* @__PURE__ */ u3("summary", { children: "Logins" }),
       /* @__PURE__ */ u3("ul", { children: logins.map((login) => /* @__PURE__ */ u3("li", { children: [
@@ -7590,9 +7606,6 @@
     }
   }
   getngc();
-  window.whograded = () => {
-    return window.kclass.ng.context._paging?._currentPage?.gradingStudyUnitInfo?.BeforeGraderID;
-  };
 })();
     //*/
 
