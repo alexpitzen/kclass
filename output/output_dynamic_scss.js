@@ -7865,12 +7865,6 @@ div.barWrap[aria-describedby] {
   border: 3px solid;
   padding: 8px;
 }
-.studentList .studentRowHeader i.kbfocus {
-  margin-left: 48px !important;
-}
-.studentList .studentRow i.kbfocus {
-  margin-left: 38px !important;
-}
 .studentList .studyBarWrap.kbfocus {
   border: 3px solid;
 }
@@ -7989,13 +7983,18 @@ body:has(app-atx0010p) .loginAssistantsList {
 
 @media screen and (orientation: landscape) and (max-height: 733px) {
   /* Less space on grade column */
+  .studentRowHeader .checkboxColumn {
+    width: 30px !important;
+  }
+  .studentRowHeader .checkboxColumn i {
+    margin-left: 6px !important;
+  }
   .studentRowHeader .gradeColumn {
     width: unset !important;
     min-width: unset !important;
-    padding-left: 0 !important;
   }
   .studentRowHeader .nameColumn {
-    width: 185px !important;
+    width: 125px !important;
   }
   app-student-list-filler-item {
     display: none !important;
@@ -8048,15 +8047,6 @@ body:has(app-atx0010p) .loginAssistantsList {
   div.studentList:not(.tabItem) app-score-list-header .studentRowHeader, div.studentList:not(.tabItem) app-score-list-header .headerBlank, div.studentList:not(.tabItem) app-student-list-header .studentRowHeader, div.studentList:not(.tabItem) app-student-list-header .headerBlank {
     height: 25px !important;
   }
-  div.studentList:not(.tabItem) app-score-list-header .studentRowHeader .subjectColumn:has(.EFL), div.studentList:not(.tabItem) app-student-list-header .studentRowHeader .subjectColumn:has(.EFL) {
-    width: 70px !important;
-  }
-  div.studentList:not(.tabItem) app-score-list-subject-cell:nth-of-type(2) {
-    width: 70px !important;
-  }
-  div.studentList:not(.tabItem) app-student-list-subject-cell:nth-of-type(2) {
-    width: 70px !important;
-  }
   div.studentList:not(.tabItem) app-score-list-filler-item {
     display: none !important;
   }
@@ -8069,10 +8059,19 @@ body:has(app-atx0010p) .loginAssistantsList {
   div.studentList:not(.tabItem) app-student-list-header.listHeader div.studentRowHeader div.lastStudyColumn i.sortable {
     margin-right: 0px !important;
   }
+  .studentRow .checkboxColumn {
+    width: 30px !important;
+    padding-left: 6px !important;
+  }
+  .studentRow .checkboxColumn i {
+    margin-left: 0px !important;
+  }
   .studentRow .gradeColumn {
     flex: none !important;
     min-width: unset !important;
     width: unset !important;
+    max-width: 9px;
+    padding-left: 0 !important;
   }
   .studentRow .gradeColumn span {
     margin-left: 0 !important;
@@ -8080,12 +8079,35 @@ body:has(app-atx0010p) .loginAssistantsList {
   .studentRow .gradeColumn .columnContent {
     width: 10px !important;
   }
-  .studentRow .nameColumn {
-    padding-right: 0px !important;
-    flex-basis: 248px !important;
+  app-student-list-header .subjectColumn {
+    width: 172px !important;
   }
-  .studentRow .nameColumn .fullNameEN {
-    width: 234px !important;
+  app-student-list-item .subjectColumn {
+    width: 172px !important;
+    padding: 0px 5px !important;
+  }
+  app-student-list-item .subjectColumn .subjectStatus {
+    width: 106px !important;
+  }
+  app-student-list-item .lastStudyColumn {
+    flex-basis: 75px !important;
+  }
+  app-student-list-item .nameColumn {
+    padding-right: 0px !important;
+    flex-basis: 225px !important;
+  }
+  app-student-list-item .nameColumn .fullNameEN {
+    width: 200px !important;
+  }
+  app-score-list-item .nameColumn {
+    padding-right: 0px !important;
+    flex-basis: 214px !important;
+  }
+  app-score-list-item .nameColumn .kana {
+    width: 100px !important;
+  }
+  app-score-list-item .nameColumn .fullNameEN {
+    width: 200px !important;
   }
   .container {
     min-width: unset !important;

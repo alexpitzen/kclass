@@ -1,13 +1,19 @@
 @media screen and (orientation:landscape) and (max-height:733px) {
     /* Less space on grade column */
     .studentRowHeader {
+        .checkboxColumn {
+            width: 30px !important;
+
+            i {
+                margin-left: 6px !important;
+            }
+        }
         .gradeColumn {
             width: unset !important;
             min-width: unset !important;
-            padding-left: 0 !important;
         }
         .nameColumn {
-            width: 185px !important;
+            width: 125px !important;
         }
     }
 
@@ -72,17 +78,7 @@
             .studentRowHeader, .headerBlank {
                 height: 25px !important;
             }
-            .studentRowHeader .subjectColumn:has(.EFL) {
-                width: 70px !important;
-            }
         }
-        app-score-list-subject-cell:nth-of-type(2) {
-            width: 70px !important;
-        }
-        app-student-list-subject-cell:nth-of-type(2) {
-            width: 70px !important;
-        }
-
         app-score-list-filler-item {
             display: none !important;
         }
@@ -101,10 +97,20 @@
     }
 
     .studentRow {
+        .checkboxColumn {
+            width: 30px !important;
+            padding-left: 6px !important;
+
+            i {
+                margin-left: 0px !important;
+            }
+        }
         .gradeColumn {
             flex: none !important;
             min-width: unset !important;
             width: unset !important;
+            max-width: 9px;
+            padding-left: 0 !important;
             span {
                 margin-left: 0 !important;
             }
@@ -112,11 +118,41 @@
                 width: 10px !important;
             }
         }
+    }
+    app-student-list-header {
+        .subjectColumn {
+            width: 172px !important;
+        }
+    }
+    app-student-list-item {
+        .subjectColumn {
+            width: 172px !important;
+            padding: 0px 5px !important;
+
+            .subjectStatus {
+                width: 106px !important;
+            }
+        }
+        .lastStudyColumn {
+            flex-basis: 75px !important;
+        }
         .nameColumn {
             padding-right: 0px !important;
-            flex-basis: 248px !important;
+            flex-basis: 225px !important;
             .fullNameEN {
-                width: 234px !important;
+                width: 200px !important;
+            }
+        }
+    }
+    app-score-list-item {
+        .nameColumn {
+            padding-right: 0px !important;
+            flex-basis: 214px !important;
+            .kana {
+                width: 100px !important;
+            }
+            .fullNameEN {
+                width: 200px !important;
             }
         }
     }
